@@ -283,3 +283,140 @@ color: #B4C7E7;
 font-size: 15px;
 line-height: 1.6;
 }
+
+/* Trusted By The Best */
+.box23 {
+padding: 100px 40px;
+background: #FFFFFF;
+}
+.box24 {
+max-width: 1200px;
+margin: 0 auto;
+display: flex;
+flex-wrap: wrap;
+justify-content: space-between;
+gap: 30px;
+}
+.box25 {
+width: 260px;
+max-width: 100%;
+text-align: center;
+margin: 0 auto;
+}
+.img7 {
+height: 85px;
+margin-bottom: 20px;
+object-fit: contain;
+}
+.text20 {
+margin-bottom: 12px;
+font-size: 22px;
+font-weight: normal;
+color: #1B3764;
+}
+.text21 {
+color: #8A99B3;
+font-family: Arial,sans-serif;
+font-size: 15px;
+line-height: 1.6;
+}
+
+/* Get Book Copy Today! */
+.box26 {
+padding: 80px 40px;
+background: #1B3764;
+color: #FFFFFF;
+}
+.box27 {
+max-width: 1200px;
+margin: 0 auto;
+display: flex;
+flex-wrap: wrap;
+justify-content: space-between;
+align-items: center;
+gap: 50px;
+}
+.box28 {
+width: 500px;
+max-width: 100%;
+}
+.text22 {
+font-size: 40px;
+font-weight: normal;
+color: #FFFFFF;
+}
+.text23 {
+margin-bottom: 35px;
+color: #B4C7E7;
+font-family: Arial,sans-serif;
+font-size: 16px;
+line-height: 1.6;
+}
+.btn3 {
+padding: 14px 40px;
+border: 2px solid #FFCA42;
+background: transparent;
+color: #FFFFFF;
+font-family: Georgia,serif;
+font-size: 16px;
+cursor: pointer;
+}
+.img8 {
+width: 520px;
+max-width: 100%;
+object-fit: contain;
+}
+
+/* What Will You Learn? */
+.box29 {
+padding: 100px 40px;
+background: #FFFFFF;
+}
+.box30 {
+max-width: 1200px;
+margin: 0 auto;
+display: flex;
+flex-wrap: wrap;
+justify-content: space-between;
+align-items: center;
+gap: 60px;
+}
+.box31 {
+width: 580px;
+max-width: 100%;
+display: flex;
+flex-wrap: wrap;
+gap: 24px;
+}
+.box32 {
+width: calc(50% - 12px);
+min-width: 240px;
+padding: 28px 24px;
+background: #F4F8FF;
+}
+.box33 {
+width: 44px;
+height: 44px;
+margin-bottom: 20px;
+border-radius: 50%;
+background: #FFCA42;
+color: #1B3764;
+display: flex;
+justify-content: center;
+align-items: center;
+font-size: 18px;
+}
+.text24 {
+font-size: 18px;
+line-height: 1.5;
+color: #1B3764;
+}
+.img9 {
+width: 500px;
+max-width: 100%;
+border-right: 8px solid #FFCA42;
+border-bottom: 8px solid #FFCA42;
+padding-right: 16px;
+padding-bottom: 16px;
+object-fit: cover;
+}
