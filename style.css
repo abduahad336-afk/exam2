@@ -1,0 +1,285 @@
+* {
+margin: 0;
+padding: 0;
+box-sizing: border-box;
+}
+body {
+font-family: Georgia,serif;
+color: #1B3764;
+background: #FFFFFF;
+}
+.box1 {
+padding: 30px 40px 90px;
+background: #1B3764;
+color: #FFFFFF;
+}
+.box2 {
+max-width: 1200px;
+margin: 0 auto 80px;
+display: flex;
+flex-wrap: wrap;
+justify-content: space-between;
+align-items: center;
+gap: 20px;
+}
+.box3 {
+display: flex;
+align-items: center;
+gap: 10px;
+}
+.img1 {
+width: 25px;
+height: 28px;
+}
+.text1 {
+margin-right: 15px;
+font-family: Arial,sans-serif;
+font-size: 24px;
+font-weight: bold;
+}
+.box4 {
+width: 34px;
+height: 34px;
+display: flex;
+justify-content: center;
+align-items: center;
+background: #FFFFFF;
+}
+.box5 {
+display: flex;
+flex-wrap: wrap;
+align-items: center;
+gap: 30px;
+font-family: Arial,sans-serif;
+font-size: 15px;
+}
+.box5 span {
+cursor: pointer;
+}
+.text2 {
+color: #FFCA42;
+}
+.img2 {
+width: 17px;
+height: 17px;
+filter: invert(1);
+}
+.btn1 {
+padding: 15px 38px;
+border: none;
+background: #FFCA42;
+color: #1B3764;
+font-family: Georgia,serif;
+font-size: 16px;
+cursor: pointer;
+}
+.box6 {
+max-width: 1200px;
+margin: 0 auto;
+display: flex;
+flex-wrap: wrap;
+justify-content: space-between;
+align-items: center;
+gap: 50px;
+}
+.box7 {
+width: 600px;
+max-width: 100%;
+}
+.text3 {
+margin-bottom: 18px;
+padding-left: 15px;
+border-left: 3px solid #FFCA42;
+font-size: 18px;
+font-style: italic;
+}
+.text4 {
+margin-bottom: 24px;
+font-size: 56px;
+font-weight: normal;
+line-height: 1.2;
+}
+.text5 {
+max-width: 480px;
+margin-bottom: 35px;
+color: #B4C7E7;
+font-family: Arial,sans-serif;
+font-size: 16px;
+line-height: 1.6;
+}
+.box8 {
+margin-bottom: 45px;
+display: flex;
+align-items: center;
+gap: 35px;
+}
+.text6 {
+text-decoration: underline;
+cursor: pointer;
+}
+.box9 {
+display: flex;
+flex-wrap: wrap;
+gap: 45px;
+}
+.box10 {
+padding-left: 15px;
+border-left: 3px solid #FFCA42;
+}
+.text7 {
+margin-bottom: 5px;
+font-size: 18px;
+}
+.text8 {
+color: #B4C7E7;
+font-family: Arial,sans-serif;
+font-size: 14px;
+}
+.img3 {
+width: 480px;
+max-width: 100%;
+}
+.box11 {
+padding: 80px 40px 120px;
+}
+.text9 {
+font-size: 40px;
+font-weight: normal;
+text-align: center;
+}
+.box12 {
+width: 50px;
+height: 3px;
+margin: 14px auto 55px;
+background: #FFCA42;
+}
+.box13 {
+max-width: 1200px;
+margin: 0 auto;
+display: flex;
+flex-wrap: wrap;
+justify-content: space-between;
+gap: 40px;
+}
+.box14 {
+width: 580px;
+max-width: 100%;
+display: flex;
+flex-wrap: wrap;
+align-items: center;
+gap: 30px;
+}
+.img4 {
+width: 285px;
+height: 382px;
+object-fit: cover;
+}
+.box15 {
+width: 265px;
+}
+.text10 {
+margin-bottom: 12px;
+font-size: 26px;
+font-weight: normal;
+}
+.text11 {
+margin-bottom: 12px;
+color: #FFCA42;
+font-size: 19px;
+font-weight: bold;
+}
+.text12 {
+margin-bottom: 16px;
+color: #8A99B3;
+font-size: 15px;
+line-height: 1.5;
+}
+.text13 {
+margin-bottom: 20px;
+font-size: 16px;
+}
+.btn2 {
+padding: 12px 36px;
+border: 2px solid #FFCA42;
+background: #FFFFFF;
+color: #1B3764;
+font-family: Georgia,serif;
+font-size: 16px;
+cursor: pointer;
+}
+.box16 {
+padding: 100px 40px;
+display: flex;
+flex-wrap: wrap;
+justify-content: center;
+align-items: center;
+gap: 80px;
+background: #F4F8FF;
+}
+.img5 {
+width: 541px;
+height: 636px;
+max-width: 100%;
+border: 8px solid #FFCA42;
+object-fit: none;
+}
+.box17 {
+width: 560px;
+max-width: 100%;
+}
+.text14 {
+font-size: 40px;
+font-weight: normal;
+}
+.box18 {
+width: 50px;
+height: 3px;
+margin: 12px 0 24px;
+background: #FFCA42;
+}
+.text15 {
+margin-bottom: 34px;
+color: #8A99B3;
+font-size: 17px;
+line-height: 1.65;
+}
+.box19 {
+margin-bottom: 34px;
+display: flex;
+flex-wrap: wrap;
+gap: 30px;
+}
+.box20 {
+padding-left: 15px;
+border-left: 1px solid #FFCA42;
+}
+.text16 {
+font-size: 40px;
+}
+.text17 {
+color: #8A99B3;
+font-size: 14px;
+}
+.box21 {
+max-width: 460px;
+padding: 20px 24px;
+display: flex;
+flex-wrap: wrap;
+align-items: center;
+gap: 22px;
+background: #1B3764;
+}
+.img6 {
+width: 105px;
+height: 105px;
+}
+.text18 {
+margin-bottom: 8px;
+color: #FFCA42;
+font-size: 20px;
+}
+.text19 {
+color: #B4C7E7;
+font-size: 15px;
+line-height: 1.6;
+}
